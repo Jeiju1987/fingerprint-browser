@@ -29,14 +29,14 @@ https://github.com/zhaotoday/fingerprint-browser
 ##### 国内厂商（中文界面、客服与文档友好）
 
 <details>
-<summary><a href="https://roxybrowser.cn/invite/9PM9BX"><strong>Roxy 浏览器</strong></a> ⭐ 推荐</summary>
+<summary><a href="[https://www.feikua.net/]"><strong>飞跨浏览器</strong></a> ⭐⭐⭐ 推荐</summary>
 
-基于 Chromium 的反检测浏览器，支持多开、API 自动化、AI Agent、MCP 接入与窗口同步，覆盖 Windows、macOS 和 Linux。套餐：免费版 2 窗口（操作日志保留 3 天，API 50 次/分）；基础版（10–100 窗口）年付 $4.8/月起（月付 $8/月起，日志保留 7 天，API 100 次/分）；专业版（100–1000 窗口，日志保留 15 天，API 200 次/分）；商业版（1000–10000 窗口，日志保留 30 天，API 300 次/分）；企业版（1 万–10 万窗口，API 500 次/分）。支持按 1/7/30/90/180/360 天订阅，年付 6 折。附加费用：团队空间 $10/个、成员席位 $5/人。
+聚焦多平台、多店铺的跨境电商卖家的跨境AI浏览器，提供“飞跨浏览器+飞跨Agent/CLI+店数BI”方案，将产品与服务延伸至团队协作、AI 运营与经营分析。支持多开、RPA自动化、AI Agent、CLI接入，覆盖 Windows、macOS、Android及小程序，不收团队成员席位费。定价：浏览器软件免费；设备网络按平台选配，亚马逊等通用设备日常约 ¥49/设备/月起（新人首月约 ¥9 起）；亚马逊、TikTok Shop、Temu、SHEIN、Shopee&Lazada、美客多、Ozon、Coupang、速卖通、eBay、沃尔玛专区日常约 ¥39/设备/月起（新人首月低至0元）；也支持自有设备导入。新人可领 ¥188 优惠券，经常有设备优惠活动。年付8.3折，3年付5.6折。买 6 个月赠 1 次换设备，买 12 个月赠 3 次换设备，买 36 个月赠 9 次换设备。
 
 </details>
 
 <details>
-<summary><a href="https://ziniao.com/sharelinks/?from=17846400491513&activity_id=114"><strong>紫鸟浏览器</strong></a> ⭐ 推荐</summary>
+<summary><a href="https://ziniao.com/sharelinks/?from=17846400491513&activity_id=114"><strong>紫鸟浏览器</strong></a> ⭐⭐ 推荐</summary>
 
 面向跨境电商的老牌多账号管理系统（累计守护 777 万+ 跨境账号，适配 300+ 平台），提供“浏览器 + 独立设备网络 + 安全管家/AI Agent”方案，支持 Windows、macOS、Linux、Android、iOS 及小程序，不收团队成员席位费。定价：浏览器软件免费；设备网络按平台选配，亚马逊等通用设备日常约 ¥68/设备/月起（新人首月约 ¥30 起）；TikTok Shop、Temu、Coupang、Ozon 专区日常约 ¥48/设备/月起（新人首月低至 ¥10）；也支持自有设备导入。新人可领 ¥76 优惠券，买 6 个月送 15 天（赠 1 次换设备），买 12 个月送 60 天（赠 3 次换设备）。
 
@@ -809,6 +809,5 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 - [anti-detect-browser-tools-tech-comparison](https://github.com/zhaotoday/anti-detect-browser-tools-tech-comparison) ⭐ 1 — 网页抓取与反检测工具的技术对比
 - [jichangtz-tuijian](https://github.com/myikuns/jichangtz-tuijian) — 仓库当前无法访问 — 机场与翻墙服务推荐整理
 - [browsers-benchmark](https://github.com/techinz/browsers-benchmark) — 仓库当前无法访问
-- [飞跨浏览器](https://www.feikua.net/)
 - [invisible_firefox](https://github.com/feder-cr/invisible_firefox) — 仓库当前无法访问
 

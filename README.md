@@ -29,7 +29,7 @@ https://github.com/zhaotoday/fingerprint-browser
 ##### 国内厂商（中文界面、客服与文档友好）
 
 <details>
-<summary><a href="[https://www.feikua.net/]"><strong>飞跨浏览器</strong></a> ⭐⭐⭐ 推荐</summary>
+<summary><a href="https://www.feikua.net/"><strong>飞跨浏览器</strong></a> ⭐⭐⭐ 推荐</summary>
 
 聚焦多平台、多店铺的跨境电商卖家的跨境AI浏览器，提供“飞跨浏览器+飞跨Agent/CLI+店数BI”方案，将产品与服务延伸至团队协作、AI 运营与经营分析。支持多开、RPA自动化、AI Agent、CLI接入，覆盖 Windows、macOS、Android及小程序，不收团队成员席位费。定价：浏览器软件免费；设备网络按平台选配，亚马逊等通用设备日常约 ¥49/设备/月起（新人首月约 ¥9 起）；亚马逊、TikTok Shop、Temu、SHEIN、Shopee&Lazada、美客多、Ozon、Coupang、速卖通、eBay、沃尔玛专区日常约 ¥39/设备/月起（新人首月低至0元）；也支持自有设备导入。新人可领 ¥188 优惠券，经常有设备优惠活动。年付8.3折，3年付5.6折。买 6 个月赠 1 次换设备，买 12 个月赠 3 次换设备，买 36 个月赠 9 次换设备。
 

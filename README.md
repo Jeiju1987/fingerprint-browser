@@ -6,7 +6,7 @@
 
 #### 收录内容
 
-- **商用指纹浏览器（27 款）**：含 Roxy、紫鸟、AdsPower、比特、Hubstudio、MoreLogin、MostLogin、DICloak、Multilogin、GoLogin、Dolphin Anty、Octo Browser、GeeLark、Linken Sphere、Undetectable、Kameleo、CloakBrowser 等国内外主流产品的核心功能、免费额度、套餐价格、API 与 MCP 支持情况。
+- **商用指纹浏览器（27 款）**：含飞跨、紫鸟、AdsPower、比特、Hubstudio、MoreLogin、MostLogin、DICloak、Multilogin、GoLogin、Dolphin Anty、Octo Browser、GeeLark、Linken Sphere、Undetectable、Kameleo、CloakBrowser 等国内外主流产品的核心功能、免费额度、套餐价格、API 与 MCP 支持情况。
 - **代理 IP 服务商（28 家）**：含 Rola IP、Proxy-Seller、Bright Data、Oxylabs、Decodo（原 Smartproxy）、快代理、青果网络、IPIDEA、922 Proxy、LunaProxy、PIA Proxy、Kookeey、SOAX、IPRoyal、Webshare、DataImpulse 等动态住宅、静态 ISP、数据中心与移动代理的计费方式与参考单价。
 - **开源项目与技术生态**：涵盖开源反检测浏览器（Camoufox、CloakBrowser、BotBrowser、VirtualBrowser 等）、Chromium 内核指纹定制源码、反检测自动化框架（Patchright、undetected-chromedriver、nodriver、pydoll、SeleniumBase 等）、指纹生成与伪造库（fingerprint-suite、browserforge 等）、指纹检测工具（FingerprintJS、CreepJS、BrowserScan、Whoer 等）以及 Chromium 编译与逆向文章视频。
 

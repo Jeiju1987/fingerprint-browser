@@ -19,7 +19,7 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
-SITE = ROOT / "docs"
+SITE = ROOT / "site"
 OUT_HTML = SITE / "index.html"
 OUT_SITEMAP = SITE / "sitemap.xml"
 OUT_ROBOTS = SITE / "robots.txt"
@@ -764,7 +764,7 @@ def main() -> None:
       <div class="hero__copy">
         <h1>指纹浏览器资源合集</h1>
         <p class="hero__sub">指纹浏览器又称防关联浏览器，为每个账号隔离独立的浏览器指纹、Cookies 与 IP 环境，让平台把多个账号识别为互不相关的真实用户，从而降低多账号运营中的关联封号风险。</p>
-        <p class="hero__cta"><strong>专业接单</strong>：本人主攻浏览器与云手机生态应用开发，有需求的大佬请私聊 QQ：<strong>6421664</strong>。</p>
+        <p class="hero__cta"><strong>飞跨浏览器</strong>：面向跨境电商多店铺场景的防关联浏览器，支持独立 IP 设备与团队权限管理。详见 <a href="https://www.feikua.net/">www.feikua.net</a>。</p>
 
         <form class="search" role="search" onsubmit="return false">
           <label class="sr-only" for="q">搜索资源</label>

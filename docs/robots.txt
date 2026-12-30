@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jeiju1987.github.io/fingerprint-browser/sitemap.xml
